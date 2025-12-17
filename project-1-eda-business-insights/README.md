@@ -1,12 +1,12 @@
 # Exploratory Data Analysis (EDA) – Business Insights
 
-## 📌 Project Overview
+##  Project Overview
 This project performs **Exploratory Data Analysis (EDA)** on a real-world business dataset to uncover patterns in customer spending and tipping behavior.  
 The goal is to derive **actionable business insights** using Python data analysis and visualization tools.
 
 ---
 
-## 🎯 Objective
+##  Objective
 - Understand customer spending behavior
 - Analyze tipping patterns
 - Identify factors influencing higher tips
@@ -14,7 +14,7 @@ The goal is to derive **actionable business insights** using Python data analysi
 
 ---
 
-## 📊 Dataset
+##  Dataset
 - Dataset: `tips` dataset (from Seaborn)
 - Records: 244 customer entries
 - Features include:
@@ -28,7 +28,7 @@ The goal is to derive **actionable business insights** using Python data analysi
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 - Python 3.12
 - Pandas
 - NumPy
@@ -38,7 +38,7 @@ The goal is to derive **actionable business insights** using Python data analysi
 
 ---
 
-## 🔍 Analysis Performed
+## Analysis Performed
 - Data loading and inspection
 - Data type and structure analysis
 - Descriptive statistics
@@ -50,7 +50,7 @@ The goal is to derive **actionable business insights** using Python data analysi
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 - There is a **positive relationship** between total bill and tip amount.
 - Most customers dine in **small groups (2–3 people)**.
 - High-value customers contribute disproportionately to higher tips.
@@ -59,15 +59,15 @@ The goal is to derive **actionable business insights** using Python data analysi
 
 ---
 
-## 🚀 Outcome
+## Outcome
 This project demonstrates:
 - Strong foundational skills in **data analysis**
 - Ability to extract **business insights**
-- Clean, reproducible analytical workflow
+- Clean, reproducible analytical workflow throughout
 
 ---
 
-## 📌 Author
+##  Author
 **Shariqa Tafeem**  
 M.Sc. Mathematics | Aspiring Data & Analytics Professional  
 GitHub: https://github.com/ShariqaTafeem
